@@ -5,7 +5,7 @@
 ## Hi there 👋
 ## Welcome to Leonard's corner of GitHub
 
-- 🔭 I’m currently in school, exploring computer science and electronics
+- 🔭 I’m currently in uni, exploring computer science.
 - 🌱 I enjoy learning how to implement more complex Python algorithms
 - 👯 I’m open to collaborating on coding projects, especially in Python
 - 💬 Feel free to ask me about algorithm optimization (I find it really fun!)
