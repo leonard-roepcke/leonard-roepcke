@@ -10,7 +10,7 @@ First-semester computer science student in Konstanz. I like understanding things
 
 - [**phdl**](https://github.com/leonard-roepcke/phdl): a Python-style hardware description language. Build gates, flip-flops and whole CPUs in the browser, simulated in Rust/WASM.
 - [**moonlander-layout-editor**](https://github.com/leonard-roepcke/moonlander-layout-editor): a browser editor for my keyboard's QMK keymap that syncs with the file live.
-- [**CPU**](https://github.com/leonard-roepcke/CPU): the software version of the breadboard project above.
+- [**CPU**](https://github.com/leonard-roepcke/CPU): an emulated small computer, similar to the Hack architecture, with an assembler that turns my own assembly into binary it runs.
 
 #### Older things I still like
 
