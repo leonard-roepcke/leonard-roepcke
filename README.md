@@ -1,27 +1,23 @@
-<table style="width:100%; border:none;">
-<tr>
-<td style="vertical-align:top; padding-right:30px; width:50%">
+### Hi, I'm Leonard
 
-## Hi there 👋
-## Welcome to Leonard's corner of GitHub
+First-semester computer science student in Konstanz. I like understanding things from the bottom up, so I usually end up building them myself: logic gates into a GPU, matrices into a neural net, a few bash scripts into a learning system I use every morning.
 
-- 🔭 I’m currently in uni, exploring computer science.
-- 🌱 I enjoy learning how to implement more complex Python algorithms
-- 👯 I’m open to collaborating on coding projects, especially in Python
-- 💬 Feel free to ask me about algorithm optimization (I find it really fun!)
-- ⚡ Fun fact: I do my best coding between 4–7am
+<img src="cover_image.jpeg" alt="Breadboards full of wires and logic-gate chips" width="100%">
 
-</td>
-<td style="vertical-align:top; text-align:right;; width:50%">
+<sub>A small GPU I built from real logic-gate chips on breadboards.</sub>
 
-<img src="https://leetcard.jacoblin.cool/leonard-roepcke?theme=dark&font=Noto%20Sans%20Medefaidrin&ext=heatmap" alt="Leetcard" width="400" style="margin-bottom:12px;">
-<a href="https://github.com/leonard-roepcke">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=leonard-roepcke&layout=compact&theme=radical&show_icons=true" alt="" width="400">
-</a>
-<img src="cover_image.jpeg" alt="Cover Image" width="400" style="margin-bottom:12px;">
+#### What I'm building
 
-An IC computer built from logic gates.
+- [**phdl**](https://github.com/leonard-roepcke/phdl): a Python-style hardware description language. Build gates, flip-flops and whole CPUs in the browser, simulated in Rust/WASM.
+- [**moonlander-layout-editor**](https://github.com/leonard-roepcke/moonlander-layout-editor): a browser editor for my keyboard's QMK keymap that syncs with the file live.
+- [**CPU**](https://github.com/leonard-roepcke/CPU): the software version of the breadboard project above.
 
-</td>
-</tr>
-</table>
+#### Older things I still like
+
+[TikTakToe with alpha-beta pruning](https://github.com/leonard-roepcke/TikTakToeAlthaBeta) · [boid swarm](https://github.com/leonard-roepcke/boid_swarm) · [evolving a tiny AI without matrices](https://github.com/leonard-roepcke/simple-ai) · [vector game](https://github.com/leonard-roepcke/vector_game)
+
+#### Right now
+
+Learning C++ at uni, writing Python for fun, and practising the front lever away from the keyboard. Best coding hours: 4 to 7 am.
+
+[leonard-roepcke.github.io](https://leonard-roepcke.github.io)
